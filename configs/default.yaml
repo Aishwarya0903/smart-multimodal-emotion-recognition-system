@@ -1,0 +1,39 @@
+project:
+  name: smart-multimodal-emotion-recognition-system
+  seed: 42
+
+data:
+  metadata_csv: data/metadata.csv
+  labels:
+    - angry
+    - disgust
+    - fear
+    - happy
+    - neutral
+    - sad
+    - surprise
+  synthetic_samples: 280
+  validation_split: 0.2
+
+features:
+  visual_dim: 478
+  audio_dim: 40
+  text_dim: 384
+  max_video_frames: 32
+  image_size: 224
+  whisper_model: base
+  text_model: sentence-transformers/all-MiniLM-L6-v2
+
+model:
+  hidden_dim: 256
+  fusion_dim: 384
+  dropout: 0.25
+
+training:
+  batch_size: 16
+  epochs: 8
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  num_workers: 0
+  checkpoint_dir: artifacts/checkpoints
+

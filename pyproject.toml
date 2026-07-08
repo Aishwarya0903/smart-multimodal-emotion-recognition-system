@@ -1,0 +1,17 @@
+[project]
+name = "smart-multimodal-emotion-recognition-system"
+version = "0.1.0"
+description = "Multimodal emotion recognition using facial, speech, and text features."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Project Author" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+

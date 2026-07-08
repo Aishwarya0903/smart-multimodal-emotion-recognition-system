@@ -1,0 +1,5 @@
+video_path,audio_path,text,label
+data/raw/videos/sample_001.mp4,data/raw/audio/sample_001.wav,I am feeling great today,happy
+data/raw/videos/sample_002.mp4,data/raw/audio/sample_002.wav,I cannot believe this happened,surprise
+data/raw/videos/sample_003.mp4,data/raw/audio/sample_003.wav,This is very upsetting,sad
+
